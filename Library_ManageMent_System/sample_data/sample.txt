@@ -1,0 +1,24 @@
+# --- BOOKS ---
+
+# Format: ISBN | Title | Author | Genre
+
+101 | Wings of Fire | A.P.J. Abdul Kalam | Biography
+102 | The Guide | R.K. Narayan | Fiction
+103 | Train to Pakistan | Khushwant Singh | Historical Fiction
+104 | The White Tiger | Aravind Adiga | Fiction
+105 | Ignited Minds | A.P.J. Abdul Kalam | Motivation
+106 | Malgudi Days | R.K. Narayan | Short Stories
+107 | India After Gandhi | Ramachandra Guha | History
+108 | The Palace of Illusions | Chitra Banerjee Divakaruni | Mythology
+109 | Chanakya Neeti | Chanakya | Philosophy
+110 | You Can Win | Shiv Khera | Self Help
+
+# --- MEMBERS ---
+
+# Format: MemberID | Name | Contact
+
+M1 | Aarav Sharma | 9876543210
+M2 | Priya Verma | 9123456780
+M3 | Rahul Singh | 9988776655
+M4 | Sneha Patel | 9090909090
+M5 | Aditya Mehta | 9012345678
